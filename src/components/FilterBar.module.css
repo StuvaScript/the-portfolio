@@ -1,0 +1,21 @@
+.wrap {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 8px 0 18px;
+}
+
+.chip {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+  padding: 8px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.active {
+  background: var(--brand);
+  color: #0b0f14;
+  border-color: transparent;
+}

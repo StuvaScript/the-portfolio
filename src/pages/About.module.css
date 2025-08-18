@@ -1,0 +1,17 @@
+.header {
+  margin: 28px 0 10px;
+}
+
+.lead {
+  color: var(--muted);
+}
+
+.section {
+  padding: 18px;
+  margin: 16px 0;
+}
+
+.skills {
+  columns: 2;
+  gap: 20px;
+}

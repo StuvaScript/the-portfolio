@@ -1,0 +1,26 @@
+:root {
+  --bg: #0b0c10;
+  --surface: #111218;
+  --text: #e9edf1;
+  --muted: #9aa4af;
+  --brand: #6cf0c2;
+  --brand-600: #3fd7a6;
+  --border: #1c1f28;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+  --radius: 12px;
+  --maxw: 1100px;
+  --step--1: clamp(12px, 0.85vw, 14px);
+  --step-0: clamp(14px, 1vw, 16px);
+  --step-1: clamp(18px, 1.4vw, 22px);
+  --step-2: clamp(24px, 2vw, 32px);
+  --step-3: clamp(32px, 3vw, 44px);
+}
+
+[data-theme="light"] {
+  --bg: #f7f8fb;
+  --surface: #fff;
+  --text: #0e1116;
+  --muted: #515a67;
+  --border: #e8ecf2;
+  --shadow: 0 10px 30px rgba(20, 27, 37, 0.08);
+}

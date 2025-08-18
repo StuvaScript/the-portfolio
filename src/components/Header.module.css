@@ -1,0 +1,44 @@
+.header {
+  position: sticky;
+  top: 0;
+  backdrop-filter: saturate(160%) blur(6px);
+  border-bottom: 1px solid var(--border);
+  background: color-mix(in oklab, var(--bg) 85%, transparent);
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+
+.dot {
+  color: var(--brand);
+}
+
+.nav {
+  display: flex;
+  gap: 18px;
+}
+
+.nav a {
+  padding: 10px 6px;
+  color: var(--muted);
+}
+
+.active {
+  color: var(--text);
+  border-bottom: 2px solid var(--brand);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}

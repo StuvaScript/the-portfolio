@@ -1,0 +1,30 @@
+.footer {
+  border-top: 1px solid var(--border);
+  margin-top: 56px;
+  background: var(--surface);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 24px 0;
+  color: var(--muted);
+}
+
+.links {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.links a {
+  color: var(--muted);
+}
+
+.links a:hover {
+  color: var(--text);
+}
