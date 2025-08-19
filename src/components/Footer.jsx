@@ -1,11 +1,12 @@
 import styles from "./Footer.module.css";
+
 export default function Footer() {
   return (
     <footer className={styles.footer}>
       <div className="container">
         <div className={styles.row}>
           <p>
-            © {new Date().getFullYear()} Your Name. Built with React + Vite.
+            © {new Date().getFullYear()} Stu MacLeod. Built with React + Vite.
           </p>
           <ul className={styles.links} aria-label="Social links">
             <li>

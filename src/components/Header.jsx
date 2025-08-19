@@ -13,7 +13,7 @@ export default function Header() {
             <span className={styles.dot} aria-hidden>
               ●
             </span>{" "}
-            Your Name
+            Stu MacLeod
           </Link>
           <nav className={styles.nav}>
             <NavLink
