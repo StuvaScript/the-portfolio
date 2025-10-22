@@ -1,16 +1,16 @@
 export const projects = [
   {
-    slug: "restaurant-ordering-app",
-    title: "Restaurant Ordering App",
-    year: "2025",
+    slug: "eventopia-app",
+    title: "Eventopia",
+    year: "2024",
     role: ["Frontend", "UX"],
     stack: ["React", "Vite", "React Router", "CSS Modules"],
     excerpt:
       "Mobile‑first ordering with cart, real‑time menu filtering, and checkout flow.",
     impact: ["- Reduced time-to-order by 35%", "- 98 Lighthouse PWA score"],
-    cover: "/images/order-app-cover.jpg",
-    url: "https://yourdemo.example.com",
-    repo: "https://github.com/yourname/restaurant-ordering",
+    cover: "/images/eventopia.png",
+    url: "https://eventopia-frontend.onrender.com/",
+    repo: "https://github.com/StuvaScript/eventopia-frontend",
     problem: "Busy bar had slow phone orders and inaccurate menu availability.",
     solution:
       "Built responsive ordering with modifier options, availability toggles, and offline caching.",
